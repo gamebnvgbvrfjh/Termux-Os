@@ -1,6 +1,6 @@
 clear
 echo -e "\e[1;36m╭━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╮\e[0m"
-echo -e "\e[1;36m┃  \e[1;32m[★] \e[1;35mT E R M U X   S E C U R E  R I V A L  T E R M I N A L \e[1;32m[★]\e[1;36m  ┃\e[0m"
+echo -e "\e[1;36m┃  \e[1;32m[★] \e[1;35mT E R M U X   S E C U R E   T E R M I N A L \e[1;32m[★]\e[1;36m  ┃\e[0m"
 echo -e "\e[1;36m┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫\e[0m"
 echo -e "\e[1;33m            We Are Anonymous. We Are Legion.\e[0m"
 echo ""
@@ -9,7 +9,7 @@ echo ""
 figlet -f standard ' MixyZx ' | lolcat
 
 echo -e "\e[1;36m┣━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┫\e[0m"
-echo -e "\e[1;37m              Actions Should Speak Louder Than Voicek,\e[0m"
+echo -e "\e[1;37m              Actions Should Speak Louder Than Voice,\e[0m"
 echo -e "\e[1;31m                 Rivalry Is The Best Policy.\e[0m"
 echo -e "\e[1;36m╰━━━━━━━━━━━━━━ \e[1;34m[★] \e[1;32mBy Top Tier Rival Rudransh \e[1;34m[★] \e[1;36m━━━━━━━━━━━━━━╯\e[0m"
 
